@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test files
+test_*.txt
+test_*.py
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+
+# Reports (for development only)
+FINAL_REPORT.md
+TEST_REPORT.md
+SUMMARY.txt
+00_START_HERE.txt
+README_EMAIL_VALIDATOR.md
+README_TELEGRAM_SENDER.md
+GIT_GUIDELINES.md
